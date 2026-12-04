@@ -1,0 +1,23 @@
+
+# ==========================================
+# PCG-FG Python Dependencies
+# Python 3.11
+# ==========================================
+
+# Scientific computing
+numpy
+scipy
+pandas
+
+# Deep learning
+torch-geometric
+
+# Molecular modeling and cheminformatics
+rdkit
+
+# Data analysis and visualization
+scikit-learn
+matplotlib
+
+# Utilities
+tqdm
